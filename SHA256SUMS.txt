@@ -1,0 +1,2 @@
+b948abf840797b4724ae7dbe8e9001d195bc883371df6c8a6436e36aabd3dfa3  bonsai_abliteration_l17_51_s13.gguf
+2293e99f498918e86d74f9c5f88c02e3c388c5b45c5b2fd92e57a56abfdb1cf4  bonsai_direction_l17_51.gguf
